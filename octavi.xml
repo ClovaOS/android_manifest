@@ -32,7 +32,7 @@
   <project path="external/freetype" name="android_external_freetype" remote="clova" revision="f79712d221fca733427e982697d7172190a183c4" />
   <project path="external/gptfdisk" name="android_external_gptfdisk" remote="clova" revision="17.0" />
   <project path="external/hplip" name="android_external_hplip" remote="clova" revision="15a5f7bbbdfd1688d457a19147050c0823aa1b23" />
-  <project path="external/jemalloc_new" name="android_external_jemalloc-new" remote="octavi" />
+  <project path="external/jemalloc_new" name="android_external_jemalloc-new" remote="clova" />
   <project path="external/json-c" name="android_external_json-c" remote="clova" revision="17.0" />
   <project path="external/libcupsfilters" name="android_external_libcupsfilters" remote="clova" revision="ec413dc37e1dc04a4a37e609848c4d28f66642dc" />
   <project path="external/libhevc" name="android_external_libhevc" remote="clova" revision="ed089a4db0beedb6e63034fc402b3a2eaff4c6f6" />
@@ -135,6 +135,6 @@
   <project path="trusty/user/base" name="android_trusty_user_base" remote="clova" revision="e957c24ccd29638ec03946b1eeae3605d8f715ed" />
   <project path="vendor/clova" name="android_vendor_clova" remote="clova" revision="17.0" />
   <project path="vendor/ota" name="android_vendor_ota" remote="clova" revision="17.0" />
-  <project path="vendor/qcom/common" name="proprietary_vendor_qcom_common" remote="octavi" />
+  <project path="vendor/qcom/common" name="proprietary_vendor_qcom_common" remote="clova" />
   <project name="android_external_zlib" path="external/zlib" remote="clova" revision="1d8c0618c842acd2ab59ae90e4b26f70b9a6b01f" />
 </manifest>

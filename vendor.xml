@@ -131,7 +131,9 @@
   <project path="device/sony/pdx234" name="android_device_sony_pdx234" remote="clova" revision="C-6.6" />
   <project path="device/sony/pdx237" name="android_device_sony_pdx237" remote="clova" revision="C-6.6" />
   <project path="hardware/sony" name="android_hardware_sony" remote="clova" revision="C-6.6" />
-  <project path="kernel/sony/sm8550" name="android_kernel_sony_sm8550" remote="clova" revision="C-6.6" sync-s="true" />
+  <project path="kernel/sony/sm8550" name="android_kernel_sony_sm8550" remote="clova" revision="C-6.6" />
+  <!-- KernelSU submodule of the kernel (repo does not check it out): keep in sync with its gitlink -->
+  <project path="kernel/sony/sm8550/KernelSU" name="tiann/KernelSU" remote="github" revision="0c0fdb960178fa12d80d6cbcfdcb6ad8be6a865d" upstream="refs/tags/v3.3.1" />
   <project path="kernel/sony/sm8550-devicetrees" name="android_kernel_sony_sm8550-devicetrees" remote="clova" revision="C-6.6" />
   <project path="kernel/sony/sm8550-modules" name="android_kernel_sony_sm8550-modules" remote="clova" revision="C-6.6" />
   <project path="vendor/sony/sm8550-common" name="proprietary_vendor_sony_sm8550-common" remote="clova" revision="C-6.6" />

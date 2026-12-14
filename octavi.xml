@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <manifest>
-  <project path="build/make" name="android_build_make" remote="clova" revision="904161a40978fbdc1471f3fa690ff7e88660d300">
+  <project path="build/make" name="android_build_make" remote="clova" revision="2559e3a3d9e601732cbbf917020c3a45a091a212">
     <copyfile src="core/root.mk" dest="Makefile" />
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
@@ -13,7 +13,7 @@
     <linkfile src="root.bp" dest="Android.bp" />
     <linkfile src="bootstrap.bash" dest="bootstrap.bash" />
   </project>
-  <project path="art" name="android_art" remote="clova" revision="93963645b9251004a4f0d8c4ec33f4c5efe2325a" />
+  <project path="art" name="android_art" remote="clova" revision="a54c19ceb66e3f949a228e0fbb5338fa3ba6899a" />
   <project path="bionic" name="android_bionic" remote="clova" revision="26f46da2503a2c37c0f71abcd5791fac9e45ebbf" />
   <project path="development" name="android_development" remote="clova" revision="44b832cd216dcdfdcf84dc71ee7b294e5e423bd1" />
   <project path="bootable/recovery" name="android_bootable_recovery" remote="clova" revision="17.0" />
@@ -47,15 +47,15 @@
   <project path="external/tinycompress" name="android_external_tinycompress" remote="clova" revision="17.0" />
   <project path="external/tremolo" name="android_external_tremolo" remote="clova" revision="87bfd856524ca01415ccf531a6d85339710c593b" />
   <project path="external/v4l2_codec2" name="android_external_v4l2_codec2" remote="clova" revision="17.0" />
-  <project path="external/wpa_supplicant_8" name="android_external_wpa_supplicant_8" remote="clova" revision="6b8940fce5a9952f581a4ffa6e335b27dfdfc07a" />
+  <project path="external/wpa_supplicant_8" name="android_external_wpa_supplicant_8" remote="clova" revision="0092ccf46a0e740a79aa8fc7edfcd3c45366b5d3" />
   <project path="external/zstd" name="android_external_zstd" remote="clova" revision="17.0" />
-  <project path="frameworks/av" name="android_frameworks_av" remote="clova" revision="7000492f509f1e1396a3a0977d8272f87e847ac9" />
+  <project path="frameworks/av" name="android_frameworks_av" remote="clova" revision="84cb435759c3b0bc6b3d311306fa279299ab65fb" />
   <project path="frameworks/base" name="android_frameworks_base" remote="clova" />
   <project path="frameworks/hardware/interfaces" name="android_frameworks_hardware_interfaces" remote="clova" revision="17.0" />
   <project path="frameworks/libs/systemui" name="android_frameworks_libs_systemui" remote="clova" revision="17.0" />
-  <project path="frameworks/native" name="android_frameworks_native" remote="clova" revision="b8e53c6974d2e383eed9dac84f7c703613754262" />
+  <project path="frameworks/native" name="android_frameworks_native" remote="clova" revision="ca97cd27a6a287bbf647b1aac275ef07a230d4b1" />
   <project path="frameworks/opt/net/wifi" name="android_frameworks_opt_net_wifi" remote="clova" revision="17.0" />
-  <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" remote="clova" revision="44545e3ea7af1f38299bac25568acf625f1b1450" />
+  <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" remote="clova" revision="70699f3cfc74666a02e8175e3df8838c1b48b74d" />
   <project path="hardware/broadcom/libbt" name="android_hardware_broadcom_libbt" remote="clova" revision="17.0" />
   <project path="hardware/broadcom/wlan" name="android_hardware_broadcom_wlan" remote="clova" revision="17.0" />
   <project path="hardware/google/camera" name="android_hardware_google_camera" remote="clova" revision="17.0" />
@@ -76,32 +76,32 @@
   <project path="packages/apps/ManagedProvisioning" name="android_packages_apps_ManagedProvisioning" remote="clova" revision="8fc24646cedc8d1e6f4b3bf4edacdf97415ff9d7" />
   <project path="packages/apps/Messaging" name="android_packages_apps_Messaging" remote="clova" revision="17.0" />
   <project path="packages/apps/OctaviLab" name="android_packages_apps_OctaviLab" remote="clova" revision="17.0" />
-  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="clova" revision="1e2b6a946e4ad55df07f608b9f4d78cb8210caa3" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="clova" revision="90e39ed9ce9f4c8139d4d7df8f4bf5cafdd5f13f" />
   <project path="packages/apps/SettingsIntelligence" name="android_packages_apps_SettingsIntelligence" remote="clova" revision="17.0" />
   <project path="packages/apps/Stk" name="android_packages_apps_Stk" remote="clova" revision="17.0" />
   <project path="packages/apps/Tag" name="android_packages_apps_Tag" remote="clova" revision="17.0" />
   <project path="packages/apps/ThemePicker" name="android_packages_apps_ThemePicker" remote="clova" revision="17.0" />
   <project path="packages/apps/WallpaperPicker2" name="android_packages_apps_WallpaperPicker2" remote="clova" revision="17.0" />
   <project path="packages/inputmethods/LatinIME" name="android_packages_inputmethods_LatinIME" remote="clova" revision="17.0" />
-  <project path="packages/modules/Bluetooth" name="android_packages_modules_Bluetooth" remote="clova" revision="867ddb0d941b3a3cbbf6140718c63d572166bb26" />
+  <project path="packages/modules/Bluetooth" name="android_packages_modules_Bluetooth" remote="clova" revision="52284c15226deac6166f503d66f7923768cc74bc" />
   <project path="packages/modules/Connectivity" name="android_packages_modules_Connectivity" remote="clova" revision="3e02c4928f77eeda60fb1549e307968583033b0b" />
   <project path="packages/modules/ImsMedia" name="android_packages_modules_ImsMedia" remote="clova" revision="17.0" />
   <project path="packages/modules/IntentResolver" name="android_packages_modules_IntentResolver" remote="clova" revision="a41ecf9c4409b3299974f272b3c290b789250b96" />
   <project path="packages/modules/NeuralNetworks" name="android_packages_modules_NeuralNetworks" remote="clova" revision="9088ed0a03751e5a9d9ecef4b3aa45094390f1d6" />
-  <project path="packages/modules/Nfc" name="android_packages_modules_Nfc" remote="clova" revision="a7ad6ee6b3001c10079a397ffee17482ac5b054e" />
+  <project path="packages/modules/Nfc" name="android_packages_modules_Nfc" remote="clova" revision="70afcc1a03561edd90abbc91b95696dc45b60275" />
   <project path="packages/modules/Permission" name="android_packages_modules_Permission" remote="clova" revision="17.0" />
   <project path="packages/modules/Profiling" name="android_packages_modules_Profiling" remote="clova" revision="6ca70a4aeb322133febffd7a595cfafd194166ef" />
   <project path="packages/modules/StatsD" name="android_packages_modules_StatsD" remote="clova" revision="17.0" />
   <project path="packages/modules/Telephony" name="android_packages_modules_Telephony" remote="clova" revision="2f4993f25c5a75c3156a897a95ff7c317f612406" />
   <project path="packages/modules/Uwb" name="android_packages_modules_Uwb" remote="clova" revision="87b0624927a4f4c58feae3fa9daa1aaa636e84c9" />
-  <project path="packages/modules/Wifi" name="android_packages_modules_Wifi" remote="clova" revision="fbaca09b9075659c55b11a80905d6e15c63d74eb" />
+  <project path="packages/modules/Wifi" name="android_packages_modules_Wifi" remote="clova" revision="79053f21b5facad3acd66ba411c95effca993106" />
   <project path="packages/providers/BlockedNumberProvider" name="android_packages_providers_BlockedNumberProvider" remote="clova" revision="17.0" />
   <project path="packages/providers/BookmarkProvider" name="android_packages_providers_BookmarkProvider" remote="clova" revision="17.0" />
   <project path="packages/providers/CalendarProvider" name="android_packages_providers_CalendarProvider" remote="clova" revision="17.0" />
   <project path="packages/providers/CallLogProvider" name="android_packages_providers_CallLogProvider" remote="clova" revision="17.0" />
   <project path="packages/providers/ContactsProvider" name="android_packages_providers_ContactsProvider" remote="clova" revision="8d7a5045c105c71f7a865beef26aa1a579b6ec2a" />
   <project path="packages/providers/DownloadProvider" name="android_packages_providers_DownloadProvider" remote="clova" revision="78d2bcb5a001156bcb6101150e83c8da9b1b25b1" />
-  <project path="packages/providers/MediaProvider" name="android_packages_providers_MediaProvider" remote="clova" revision="7c8a198beca044f7b11863310a94d5178e1509d9" />
+  <project path="packages/providers/MediaProvider" name="android_packages_providers_MediaProvider" remote="clova" revision="f36137f219f6b07fbda7d416ab3c8b2c8850e3d3" />
   <project path="packages/providers/TelephonyProvider" name="android_packages_providers_TelephonyProvider" remote="clova" revision="dd7b1b3b8e83bd3704166286a9a1a6326afd381b" />
   <project path="packages/screensavers/PhotoTable" name="android_packages_screensavers_PhotoTable" remote="clova" revision="17.0" />
   <project path="packages/services/BuiltInPrintService" name="android_packages_services_BuiltInPrintService" remote="clova" revision="6a16345ec22ef46954cb733b7bd948f07a9049bb" />
@@ -109,14 +109,14 @@
   <project path="packages/services/Iwlan" name="android_packages_services_Iwlan" remote="clova" revision="9f5ffb0cc4352e81c572efed2fee55fe06a51929" />
   <project path="packages/services/Mms" name="android_packages_services_Mms" remote="clova" revision="b615b6c20b2cf7f90c576fd78c2290c9e1f30512" />
   <project path="packages/services/Telecomm" name="android_packages_services_Telecomm" remote="clova" revision="4216f1d276f5e6b008790831269ab110fc540a99" />
-  <project path="packages/services/Telephony" name="android_packages_services_Telephony" remote="clova" revision="6fd33212fc4b298d1885b759ed97c3a3b569c80b" />
+  <project path="packages/services/Telephony" name="android_packages_services_Telephony" remote="clova" revision="f2b0a9a4048f42338dc52cf170f860e6cfd24001" />
   <project path="packages/wallpapers/LivePicker" name="android_packages_wallpapers_LivePicker" remote="clova" revision="17.0" />
   <project path="system/bpf" name="android_system_bpf" remote="clova" revision="17.0" />
   <project path="system/ca-certificates" name="android_system_ca-certificates" remote="clova" revision="17.0" />
   <project path="system/chre" name="android_system_chre" remote="clova" revision="17.0" />
   <project path="system/core" name="android_system_core" remote="clova" revision="e8627a55d7d021a2f980e7b79b32ae64b859940d" />
   <project path="system/extras" name="android_system_extras" remote="clova" revision="17.0" />
-  <project path="system/fs/fs_mgr" name="android_system_fs_fs_mgr" remote="clova" revision="add9c7a166ab2b116fd09f295031dee0eeb166ec" />
+  <project path="system/fs/fs_mgr" name="android_system_fs_fs_mgr" remote="clova" revision="481dfe3464c213e1eb13dea04f9bbed6b539c51c" />
   <project path="system/gsid" name="android_system_gsid" remote="clova" revision="17.0" />
   <project path="system/libfmq" name="android_system_libfmq" remote="clova" revision="8d706b1154374625143fc98665ceca54b37fae4a" />
   <project path="system/libufdt" name="android_system_libufdt" remote="clova" revision="20b1f68caf632f29efa92e59a595e76802e9efc8" />

@@ -69,7 +69,7 @@
   <project path="hardware/qcom-caf/sm8550/audio/primary-hal" name="android_hardware_qcom_audio-ar" remote="los" revision="lineage-24.0-caf-sm8550" />
   <project path="hardware/qcom-caf/sm8550/data-ipa-cfg-mgr" name="android_vendor_qcom_opensource_data-ipa-cfg-mgr" remote="clova" revision="C-6.6" />
   <project path="hardware/qcom-caf/sm8550/dataipa" name="android_vendor_qcom_opensource_dataipa" remote="clova" revision="C-6.6" />
-  <project path="hardware/qcom-caf/sm8550/display" name="android_hardware_qcom_display" remote="clova" revision="C-6.6" />
+  <project path="hardware/qcom-caf/sm8550/display" name="hardware_qcom-caf_display_sm8550" remote="clova" revision="C-6.6" />
   <project path="hardware/qcom-caf/sm8550/display-core" name="android_vendor_qcom_opensource_display-core" remote="clova" revision="C-6.6" />
   <project path="hardware/qcom-caf/sm8550/display-intf" name="android_vendor_qcom_opensource_display-intf" remote="clova" revision="C-6.6" />
   <project path="hardware/qcom-caf/sm8550/gps" name="android_hardware_qcom_gps" remote="octavi" revision="vauxite-8550" />

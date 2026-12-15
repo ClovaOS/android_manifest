@@ -119,7 +119,7 @@
   <project path="vendor/qcom/opensource/libfmjni" name="android_vendor_qcom_opensource_libfmjni" remote="los" />
   <project path="vendor/qcom/opensource/libqspa" name="android_vendor_qcom_opensource_libqspa" remote="los" />
   <project path="vendor/qcom/opensource/libvmmem" name="android_vendor_qcom_opensource_libvmmem" remote="los" />
-  <project path="vendor/qcom/opensource/power" name="android_vendor_qcom_opensource_power" remote="clova" revision="C-6.6" />
+  <project path="vendor/qcom/opensource/power" name="android_vendor_qcom_opensource_power" remote="los" />
   <project path="vendor/qcom/opensource/thermal-engine" name="android_vendor_qcom_opensource_thermal-engine" remote="los" />
   <project path="vendor/qcom/opensource/usb" name="android_vendor_qcom_opensource_usb" remote="los" />
   <project path="vendor/qcom/opensource/vibrator" name="android_vendor_qcom_opensource_vibrator" remote="los" />
